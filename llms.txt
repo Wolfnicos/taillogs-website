@@ -5,7 +5,7 @@
 ## Official pages
 
 - [AI Pet Assistant: Food & Care Questions | PetNudge](https://petnudge.fr/ai-pet-assistant.html)
-- [PetNudge — Application santé animaux et médaille NFC](https://petnudge.fr/)
+- [PetNudge: Pet Health Records, Vaccine Reminders and AI Help](https://petnudge.fr/)
 - [Pet Medication Reminders for iPhone | PetNudge](https://petnudge.fr/medication-reminder.html)
 - [Privacy Policy | PetNudge](https://petnudge.fr/privacy.html)
 - [Médaille NFC personnalisée pour animaux | PetNudge](https://petnudge.fr/shop.html)

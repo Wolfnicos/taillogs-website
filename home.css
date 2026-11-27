@@ -1189,3 +1189,52 @@ a.pn-health__card:hover {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* Every feature: three groups, search-intent headings. Uses the premium tokens. */
+.pn-all__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+.pn-all__group h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.15;
+  margin: 0 0 1rem;
+  color: var(--pn-ink);
+}
+
+.pn-all__group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pn-all__group li {
+  border-top: 1px solid var(--pn-line);
+  padding: 1rem 0;
+}
+
+.pn-all__group h4 {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 0.35rem;
+  color: var(--pn-ink);
+}
+
+.pn-all__group p {
+  font-size: 13px;
+  line-height: 1.75;
+  margin: 0;
+  color: var(--pn-ink-2);
+}
+
+@media (min-width: 900px) {
+  .pn-all__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3.5rem;
+  }
+}

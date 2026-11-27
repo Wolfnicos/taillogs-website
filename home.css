@@ -1175,3 +1175,17 @@ a.pn-health__card:hover {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Two-plan pricing (app subscription only). */
+.pn-pricing__grid--two {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+/* home-premium.css sets ".pn-home .pn-pricing__grid" to three columns above 760px and one column below,
+   so this needs the extra class to win, and only above 760px so the mobile stack stays as it is. */
+@media (min-width: 761px) {
+  .pn-home .pn-pricing__grid.pn-pricing__grid--two {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

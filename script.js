@@ -2230,7 +2230,17 @@
   // ==========================================
   // State
   // ==========================================
-  let currentLang = document.documentElement.dataset.pageLanguage || localStorage.getItem('petnudge-lang') || document.documentElement.lang || detectLanguage();
+  // Pages marked data-auto-lang (the homepage) follow the visitor's browser language on a first visit
+  // instead of the markup's lang attribute, so an English browser in Canada does not land on French.
+  // The attribute lists the languages the page is fully written in; any other browser language gets
+  // English rather than a half-translated page. A language picked by hand (localStorage) still wins.
+  const autoLang = document.documentElement.hasAttribute('data-auto-lang');
+  function detectAutoLanguage() {
+    const supported = (document.documentElement.getAttribute('data-auto-lang') || '').split(/\s+/).filter(Boolean);
+    const detected = detectLanguage();
+    return supported.length && supported.indexOf(detected) === -1 ? 'en' : detected;
+  }
+  let currentLang = document.documentElement.dataset.pageLanguage || localStorage.getItem('petnudge-lang') || (autoLang ? detectAutoLanguage() : document.documentElement.lang) || detectLanguage();
 
   function detectLanguage() {
     const browserLang = navigator.language.toLowerCase();

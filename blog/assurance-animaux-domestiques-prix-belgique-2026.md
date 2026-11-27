@@ -186,7 +186,7 @@ Une meilleure prévention signifie moins de visites d'urgence. Avec PetNudge :
 
 ### L'identification électronique : un atout pour votre assurance
 
-Certaines assurances en Belgique commencent à valoriser l'utilisation de systèmes d'identification modernes. Une médaille NFC PetNudge, personnalisée et fabriquée en France, est un complément idéal à la puce électronique obligatoire. Elle permet :
+Certaines assurances en Belgique commencent à valoriser l’utilisation de systèmes d’identification modernes. Un tag NFC ou un QR code programmé avec PetNudge est un complément idéal à la puce électronique obligatoire. Il permet :
 
 - **Un contact immédiat** sans passage chez un vétérinaire
 - **Un suivi des scans** (localisation au niveau de la ville)

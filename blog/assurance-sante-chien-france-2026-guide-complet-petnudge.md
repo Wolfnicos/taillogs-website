@@ -135,7 +135,7 @@ L'[AI Pet Assistant](https://petnudge.fr/ai-pet-assistant.html) vous permet d'ob
 
 ### Des médailles NFC pour la sécurité de votre chien
 
-PetNudge propose des médailles NFC personnalisées fabriquées en France (19,99 €). En cas de perte, tout smartphone peut scanner la médaille et vous contacter instantanément — sans que le trouveur ait besoin d'installer une application. Le mode "Lost" s'active à distance depuis l'application.
+Avec PetNudge, vous programmez votre propre tag NFC ou imprimez un QR code. En cas de perte, tout smartphone peut le scanner et vous contacter instantanément — sans que la personne qui trouve votre animal ait besoin d’installer une application. Le Mode Perdu s’active à distance depuis l’application. Selon les statistiques de la SPA, environ 80 000 chiens sont perdus chaque année en France, et moins de 30 % sont identifiés par leur propriétaire. Un tag avec vos coordonnées à jour multiplie considérablement les chances de retrouver votre animal rapidement.
 
 > **Complémentarité avec l'assurance :** Alors que votre mutuelle chien couvre les frais vétérinaires en cas d'accident, PetNudge vous aide à prévenir les accidents et à retrouver votre animal s'il se perd. Les deux services sont complémentaires.
 

@@ -130,7 +130,7 @@ Grâce à l'[assistant IA PetNudge](https://petnudge.fr/ai-pet-assistant.html), 
 
 ### L'identification NFC : une sécurité supplémentaire
 
-En complément de votre assurance, l'identification de votre chien est essentielle. Les médailles NFC PetNudge (19,99 €, fabriquées en France) permettent à toute personne trouvant votre animal de vous contacter immédiatement en tapant simplement son téléphone sur la médaille. Pas besoin d'application, pas de recherche de vétérinaire pour scanner une puce. Un complément idéal à votre contrat d'assurance.
+En complément de votre assurance, l’identification de votre chien est essentielle. Avec PetNudge, un tag NFC standard ou un QR code imprimé permet à toute personne trouvant votre animal de vous contacter immédiatement avec son téléphone. Pas besoin d’application, pas de recherche de vétérinaire pour scanner une puce. Un complément idéal à votre contrat d’assurance.
 
 > **Essayez PetNudge dès maintenant** — gérez la santé de votre chien, suivez ses traitements, et préparez les documents nécessaires pour votre assureur. [Téléchargez l'application](https://petnudge.fr/) et créez le profil de votre animal en 2 minutes.
 

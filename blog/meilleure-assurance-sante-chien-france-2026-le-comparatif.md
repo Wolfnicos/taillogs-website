@@ -62,7 +62,7 @@ Deux fonctionnalités méritent une attention particulière : l'assistant IA pou
 
 ### Les médailles NFC : une protection supplémentaire
 
-PetNudge propose également des médailles NFC personnalisées, fabriquées en France et vendues 19,99 €. En cas de perte de votre chien, le mode « Lost Mode » activé à distance affiche une alerte urgente avec vos coordonnées pour toute personne qui scannerait la médaille avec son téléphone. Une tranquillité d'esprit qui complète parfaitement une assurance santé : votre chien est protégé financièrement et physiquement.
+Avec PetNudge, vous pouvez aussi utiliser votre propre tag NFC ou un QR code imprimé. En cas de perte de votre chien, le Mode Perdu activé à distance affiche une alerte urgente avec vos coordonnées pour toute personne qui scanne le tag avec son téléphone. Une tranquillité d’esprit qui complète parfaitement une assurance santé.
 
 ## Analyse des garanties : ce qu'il faut surveiller avant de signer
 

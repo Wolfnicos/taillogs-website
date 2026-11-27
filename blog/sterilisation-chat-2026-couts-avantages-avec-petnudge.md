@@ -141,7 +141,7 @@ Voici comment utiliser l'application pour le suivi de votre chat après l'opéra
 3. **Ajoutez les traitements post-opératoires** : dans la section "Médicaments", entrez les antibiotiques ou anti-inflammatoires prescrits, avec les horaires et la durée
 4. **Programmez le rappel de contrôle** : ajoutez la date du rendez-vous de suivi vétérinaire (généralement 10 à 14 jours après l'opération)
 5. **Enregistrez le poids initial** et programmez des rappels mensuels pour surveiller l'évolution
-6. **Générez le médaillon NFC** : commandez votre médaillon personnalisé sur la [boutique PetNudge](https://petnudge.fr/shop.html) et attachez-le au collier
+- **Programmez votre tag NFC** : programmez votre propre tag NFC ou imprimez le QR code depuis l’app ([voir le guide](https://petnudge.fr/shop.html)) et attachez-le au collier
 
 ---
 
@@ -149,7 +149,7 @@ Voici comment utiliser l'application pour le suivi de votre chat après l'opéra
 
 ### Caractéristiques des médailles PetNudge
 
-Les médailles PetNudge sont conçues pour durer :
+Pour durer, choisissez un tag adapté : - **Étanche et résistant** : en époxy ou en silicone, pour supporter les intempéries et les jeux dans l’eau - **Puce NTAG213, NTAG215 ou NTAG216** : compatible avec tous les smartphones récents (Android et iOS) - **Anti-métal** si le collier a une plaque métallique - **Ou un QR code imprimé** dans un porte-étiquette étanche
 - **Impression 3D personnalisée** : le nom de votre chat est imprimé directement sur la médaille
 - **Étanche et résistante** : supporte les intempéries et les jeux dans l'eau
 - **Fabriquée en France** : fabrication locale pour une qualité garantie
@@ -161,7 +161,7 @@ Les médailles PetNudge sont conçues pour durer :
 |---------|-------------------|----------------------|-------------------|
 | Mise à jour des coordonnées | À distance via l'app | Nouvelle gravure nécessaire | Impossible sans vétérinaire |
 | Contact immédiat pour le trouveur | Tap-to-call (sans app) | Appel possible si numéro lisible | Nécessite scanner vétérinaire |
-| Prix | 19,99 € (unique) | 5 à 15 € (gravure) | 50 à 80 € (pose vétérinaire) |
+| Prix | Quelques euros (votre propre tag NFC) ou presque rien (QR imprimé) | 5 à 15 € (gravure) | 50 à 80 € (pose vétérinaire) |
 | Personnalisation | Nom imprimé + photo dans l'app | Texte gravé uniquement | Aucune |
 | Suivi des scans | Oui (localisation ville) | Non | Non |
 
@@ -206,6 +206,6 @@ Oui, plusieurs dispositifs existent : les associations comme la SPA proposent de
 - [Suivi des vaccinations avec PetNudge : protégez votre chat](https://petnudge.fr/vaccination-tracker.html)
 - [Comment choisir le bon identifiant pour votre animal ?](https://petnudge.fr/)
 
-**Prêt à sécuriser votre chat stérilisé ?** Commandez votre médaillon PetNudge personnalisé dès maintenant sur [notre boutique](https://petnudge.fr/shop.html) et bénéficiez d'une protection connectée à 19,99 €. Votre compagnon mérite le meilleur suivi — ne laissez pas un simple numéro gravé décider de son retour.
+**Prêt à sécuriser votre chat stérilisé ?** Programmez votre propre tag NFC ou imprimez son QR code avec PetNudge ([voir le guide](https://petnudge.fr/shop.html)). Votre compagnon mérite le meilleur suivi — ne laissez pas un simple numéro gravé décider de son retour.
 
 *Dernière mise à jour : 2026-05-25*

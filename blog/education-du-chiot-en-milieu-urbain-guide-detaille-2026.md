@@ -126,7 +126,7 @@ L'application PetNudge, bien que principalement conçue pour la santé et l'iden
 | Rappels vaccins | Aucun | Notifications push |
 | Gestion des urgences | Aucune | Lost Mode NFC + scan tracking |
 | Partage avec vétérinaire | Scan ou photo | Export PDF du profil santé |
-| Coût | 5-10 € (carnet) | Gratuit (app) + 19,99 € (médaille NFC) |
+| Coût | 5-10 € (carnet) | 7 jours gratuits, puis 4,99 €/mois ou 39,99 €/an + votre propre tag |
 
 ---
 

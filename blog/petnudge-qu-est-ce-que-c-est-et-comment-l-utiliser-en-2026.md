@@ -18,7 +18,7 @@ On croit souvent qu'une simple médaille gravée suffit à protéger son animal.
 <figure style="margin:1.5rem 0 2rem 0;"><img src="https://pub-2df00e47a1bc4a99abcb17ec68f147ce.r2.dev/hive/body/e5ebd1d4-9803-4cd1-ae56-c3a24bec8244.png" alt="Quest-ce que PetNudge et sa mission pour vos animaux ?" style="width:100%;max-height:420px;object-fit:cover;border-radius:8px;display:block;"></figure>
 
 
-**PetNudge** se définit comme une application mobile de gestion santé animale et d'identification connectée. Sa mission est double : centraliser toutes les données de santé de vos animaux sur votre appareil, et garantir leur retour en cas de perte grâce à des médailles NFC fabriquées en France.
+**PetNudge** se définit comme une application mobile de gestion santé animale et d’identification connectée. Sa mission est double : centraliser toutes les données de santé de vos animaux, et faciliter leur retour en cas de perte grâce à un tag NFC ou un QR code que vous programmez vous-même.
 
 ### Une application pensée pour la tranquillité d'esprit
 
@@ -119,7 +119,7 @@ L'écosystème PetNudge ne s'arrête pas au suivi médical. Il s'étend à l'ide
 
 ### La médaille NFC : un outil de protection active
 
-La médaille NFC personnalisée est fabriquée en France par impression 3D. Elle est conçue pour être imperméable et durable. Son fonctionnement est simple :
+Le tag NFC (ou le QR code imprimé) est le vôtre : PetNudge ne vend pas de tag, et l’app programme n’importe quel tag NFC standard. Son fonctionnement est simple :
 
 - **Création du profil** dans l'application (photo, nom, numéro de contact)
 - **Programmation de la médaille** via l'application
@@ -139,7 +139,7 @@ En cas de perte, activez le Lost Mode depuis l'application. Le finder verra alor
 | Rappels vaccins et médicaments | ✅ | Observance améliorée |
 | Assistant IA | ✅ | Réponses contextualisées |
 | Export de rapports | ✅ | Partage avec le vétérinaire |
-| Médaille NFC France | ✅ (19,99 €) | Contact immédiat en cas de perte |
+| Tag NFC ou QR code | ✅ (votre propre tag) | Contact immédiat en cas de perte |
 | Lost Mode | ✅ | Alerte urgente + suivi des scans |
 
 ### Pourquoi cette approche intégrée est plus efficace
@@ -163,7 +163,7 @@ Les propriétaires qui utilisent un système de gestion santé animale constaten
 
 ### Un coût maîtrisé pour une protection complète
 
-L'application elle-même est téléchargeable gratuitement. La médaille NFC personnalisée est proposée à 19,99 € — un investissement modeste comparé aux frais de fourrière ou aux annonces de recherche. C'est une assurance pragmatique.
+L’application se télécharge gratuitement et propose 7 jours d’essai, puis un abonnement à 4,99 €/mois ou 39,99 €/an. Pour l’identification, un tag NFC standard ou un QR code imprimé suffit — un investissement modeste comparé aux frais de fourrière ou aux annonces de recherche.
 
 ### Les limites à connaître avant de commencer
 
@@ -181,7 +181,7 @@ Pour ceux qui veulent aller plus loin, le [suivi de vaccination](https://petnudg
 
 ### Qu'est-ce que PetNudge ?
 
-PetNudge est une application mobile de gestion santé animale qui combine le suivi médical (vaccins, médicaments, rendez-vous) avec l'identification connectée via des médailles NFC fabriquées en France. Les données de santé sont stockées localement sur votre appareil, garantissant votre vie privée.
+PetNudge est une application mobile de gestion santé animale qui combine le suivi médical (vaccins, médicaments, rendez-vous) avec l’identification connectée via un tag NFC ou un QR code. Sur iPhone, les données de santé sont stockées localement sur votre appareil, garantissant votre vie privée.
 
 ### Comment l'assistant IA aide-t-il au quotidien ?
 
@@ -197,7 +197,7 @@ L'outil est fiable dans la mesure où les données saisies sont exactes. Il gén
 
 ### PetNudge est-il une application gratuite ?
 
-L'application est téléchargeable gratuitement avec ses fonctionnalités de gestion santé. La médaille NFC personnalisée est proposée à 19,99 €. Cette séparation permet de tester le suivi médical sans engagement avant d'investir dans l'identification connectée.
+L’application se télécharge gratuitement avec 7 jours d’essai de toutes les fonctions. Pour l’identification, vous utilisez votre propre tag NFC ou un QR code imprimé : [voir le guide](https://petnudge.fr/shop.html).
 
 ---
 

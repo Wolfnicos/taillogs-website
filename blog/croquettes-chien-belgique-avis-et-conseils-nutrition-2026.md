@@ -157,7 +157,7 @@ Le bien-être de votre chien ne se limite pas à la nourriture et aux vaccins. L
 
 ### La médaille NFC PetNudge : une sécurité permanente
 
-En cas de fugue ou de perte, chaque minute compte. La médaille NFC de PetNudge (19,99 €, achat unique, imprimée en 3D en France) permet à la personne qui trouve votre chien de scanner la médaille avec son téléphone et de vous appeler directement — sans avoir à installer d'application. Les coordonnées sont modifiables à tout moment, sans regraver la médaille.
+En cas de fugue ou de perte, chaque minute compte. Avec PetNudge, un tag NFC standard ou un QR code imprimé permet à la personne qui trouve votre chien de le scanner avec son téléphone et de vous appeler directement — sans installer d’application. Les coordonnées se modifient à tout moment dans l’app, sans changer de tag.
 
 > **En complément de l'identification obligatoire :** en Belgique, l'identification électronique (puce) est obligatoire pour les chiens. La médaille NFC n'est pas un substitut — c'est un complément qui augmente vos chances de retrouver votre animal rapidement, car elle est visible et immédiatement scannable par n'importe quel téléphone.
 

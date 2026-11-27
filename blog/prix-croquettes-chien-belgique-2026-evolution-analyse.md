@@ -127,9 +127,9 @@ C'est là que [PetNudge](https://petnudge.fr/) peut faire la différence. L'appl
 
 L'application stocke toutes ces données localement sur votre appareil, garantissant votre confidentialité totale. Aucune information personnelle n'est collectée sans votre consentement.
 
-### La boutique PetNudge : des produits sélectionnés
+### Identifier votre chien : un tag NFC ou un QR code
 
-Dans la [boutique PetNudge](https://petnudge.fr/shop.html), vous trouverez des médailles NFC personnalisées pour votre chien, fabriquées en France à partir de 19,99 €. Ces médailles permettent à toute personne qui trouve votre chien de vous contacter instantanément, sans avoir besoin d'une application. Un investissement unique qui peut vous éviter des frais vétérinaires ou de fourrière bien plus élevés.
+Avec PetNudge, vous programmez votre propre tag NFC ou imprimez un QR code ([voir le guide](https://petnudge.fr/shop.html)). Toute personne qui trouve votre chien peut ainsi vous contacter instantanément, sans avoir besoin d’une application — de quoi vous éviter des frais vétérinaires ou de fourrière bien plus élevés.
 
 ### L'assistant IA pour des conseils personnalisés
 

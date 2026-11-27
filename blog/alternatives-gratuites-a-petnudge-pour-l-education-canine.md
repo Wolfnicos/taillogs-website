@@ -25,7 +25,7 @@ Saviez-vous que **68 % des propriétaires de chiens abandonnent leur programme d
 - **Création de profils d'animaux** : enregistrez les informations essentielles de votre chien (nom, race, photo, contact du propriétaire).
 - **Gestion des soins de santé** : suivi des vaccinations, des médicaments, des rendez-vous vétérinaires et des métriques de santé.
 - **Assistant IA pour la santé animale** : un outil intelligent disponible via [l'AI Pet Assistant](https://petnudge.fr/ai-pet-assistant.html) qui répond à vos questions sur le comportement et la santé.
-- **Génération de tags NFC** : créez des médailles NFC personnalisées (19,99 €) fabriquées en France, permettant à quiconque trouve votre chien de vous contacter instantanément.
+- **Tag NFC ou QR code** : programmez votre propre tag NFC ou imprimez un QR code depuis l’app, pour que quiconque trouve votre chien puisse vous contacter instantanément.
 
 > **Point clé** : PetNudge.fr ne se contente pas de vous aider à éduquer votre chien ; il centralise l'ensemble de sa vie numérique, de l'éducation à la santé, en passant par la sécurité.
 
@@ -56,7 +56,7 @@ De nombreuses applications gratuites d'éducation canine existent sur le marché
 | Suivi des ordres de base | ✅ (souvent limité à 5-10 ordres) | ✅ (intégré dans le profil) |
 | Rappels de vaccins | ❌ (rare) | ✅ (automatique) |
 | Assistant IA | ❌ | ✅ (AI Pet Assistant) |
-| Tag NFC perdu/retrouvé | ❌ | ✅ (19,99 €) |
+| Tag NFC perdu/retrouvé | ❌ | ✅ (votre propre tag NFC ou QR) |
 | Stockage local des données | ❌ (cloud souvent) | ✅ (SwiftData local) |
 | Export de rapports santé | ❌ | ✅ |
 
@@ -100,10 +100,10 @@ Plusieurs applications payantes existent à des prix modérés (5-15 €/mois) :
 
 **Comparaison avec PetNudge.fr** :
 
-| Critère | Applications low-cost (5-15 €/mois) | PetNudge.fr (19,99 € unique pour le tag + app gratuite) |
+| Critère | Applications low-cost (5-15 €/mois) | PetNudge (4,99 €/mois ou 39,99 €/an, 7 jours gratuits) |
 |---------|--------------------------------------|----------------------------------------------------------|
-| Coût annuel | 60-180 € | 19,99 € (tag) + 0 € (app) |
-| Tag NFC | ❌ | ✅ (19,99 €, fabriqué en France) |
+| Coût annuel | 60-180 € | 39,99 € (abonnement annuel) |
+| Tag NFC | ❌ | ✅ (votre propre tag NFC ou QR imprimé) |
 | Assistant IA | ❌ (rare) | ✅ |
 | Stockage local | ❌ (cloud) | ✅ (SwiftData) |
 | Mode perdu | ❌ | ✅ |
@@ -113,10 +113,10 @@ Plusieurs applications payantes existent à des prix modérés (5-15 €/mois) :
 Contrairement aux abonnements mensuels, PetNudge.fr propose un modèle économique transparent :
 
 - **Application gratuite** : téléchargement et utilisation de base sans frais.
-- **Tag NFC à 19,99 €** : achat unique, fabriqué en France, personnalisé avec le nom de votre chien.
+- **Votre propre tag** : n’importe quel tag NFC standard ou un QR code imprimé, programmé depuis l’app.
 - **Aucun abonnement caché** : pas de frais récurrents pour les fonctionnalités essentielles.
 
-**Scénario concret** : un propriétaire qui suit un programme d'éducation de 6 mois avec une application à 9,99 €/mois dépense 59,94 €. Avec PetNudge.fr, il dépense 19,99 € une fois et bénéficie en plus du suivi santé et du mode perdu.
+**Scénario concret** : un propriétaire qui suit un programme d’éducation de 6 mois avec une application à 9,99 €/mois dépense 59,94 €. Avec PetNudge, l’abonnement annuel coûte 39,99 € après 7 jours d’essai, et inclut le suivi santé et le Mode Perdu.
 
 ---
 
@@ -163,12 +163,12 @@ Voici comment intégrer PetNudge.fr dans votre routine d'éducation canine :
 
 ### Tableau comparatif final : gratuit vs payant vs PetNudge.fr
 
-| Critère | Ressources gratuites | Applications low-cost (5-15 €/mois) | PetNudge.fr (19,99 € unique) |
+| Critère | Ressources gratuites | Applications low-cost (5-15 €/mois) | PetNudge (39,99 €/an) |
 |---------|----------------------|--------------------------------------|-------------------------------|
-| Coût total sur 1 an | 0 € | 60-180 € | 19,99 € |
+| Coût total sur 1 an | 0 € | 60-180 € | 39,99 € |
 | Suivi des progrès | ❌ (manuel) | ✅ (basique) | ✅ (intégré) |
 | Gestion santé | ❌ | ❌ (rare) | ✅ (vaccins, médicaments) |
-| Tag NFC | ❌ | ❌ | ✅ (19,99 €) |
+| Tag NFC | ❌ | ❌ | ✅ (votre propre tag) |
 | Assistant IA | ❌ | ❌ | ✅ |
 | Vie privée | ❌ (données souvent collectées) | ⚠️ (cloud) | ✅ (stockage local) |
 | Mode perdu | ❌ | ❌ | ✅ |
@@ -178,7 +178,7 @@ Voici comment intégrer PetNudge.fr dans votre routine d'éducation canine :
 PetNudge.fr est particulièrement adapté si vous :
 
 - **Débutez l'éducation d'un chiot** : le guide complet d'éducation disponible sur le blog vous donne une base solide, et l'app vous permet de suivre chaque étape.
-- **Avez un budget limité** : 19,99 € une fois, c'est moins cher qu'un seul mois d'abonnement à une application concurrente.
+- **Avez un budget limité** : l’abonnement annuel à 39,99 € revient à environ 3,33 € par mois, et vous utilisez le tag NFC ou le QR code de votre choix.
 - **Souhaitez centraliser éducation et santé** : évitez de jongler entre 3 applications différentes.
 - **Vivez en zone urbaine** : le mode perdu et le tag NFC sont essentiels dans les environnements où les chiens peuvent se perdre facilement.
 
@@ -186,7 +186,7 @@ PetNudge.fr est particulièrement adapté si vous :
 
 **Existe-t-il des alternatives gratuites ou moins chères à PetNudge.fr pour l'éducation canine en 2026 ?** La réponse est nuancée. Oui, des ressources gratuites existent (YouTube, forums, guides PDF) et peuvent vous aider à débuter. Oui, des applications low-cost proposent un suivi basique. Mais aucune alternative ne combine **éducation + santé + sécurité + vie privée** à un prix aussi compétitif que PetNudge.fr.
 
-> **Notre conseil** : commencez par explorer les ressources gratuites pour comprendre les bases de l'éducation canine. Ensuite, investissez dans PetNudge.fr pour structurer votre approche et protéger votre compagnon. **Essayez PetNudge.fr dès maintenant** en téléchargeant l'application sur l'App Store — l'app est gratuite, le tag NFC est un achat unique à 19,99 €.
+> **Notre conseil** : commencez par explorer les ressources gratuites pour comprendre les bases de l’éducation canine. Ensuite, essayez PetNudge pour structurer votre approche et protéger votre compagnon. **Essayez PetNudge** en téléchargeant l’application sur l’App Store : 7 jours gratuits, puis 4,99 €/mois ou 39,99 €/an. Pour l’identification, utilisez votre propre tag NFC ou un QR code imprimé.
 
 ---
 
@@ -202,7 +202,7 @@ Oui, des ressources gratuites fiables existent : chaînes YouTube d'éducateurs 
 
 ### Quels sont les avantages d'une solution payante comme PetNudge.fr par rapport aux alternatives gratuites ?
 
-Les avantages incluent : l'absence de publicités, un suivi personnalisé des progrès, l'intégration de la gestion santé (vaccins, médicaments), un tag NFC pour la sécurité, un assistant IA, et une politique de confidentialité robuste (données stockées localement). Le coût unique de 19,99 € pour le tag NFC est inférieur à un mois d'abonnement à une application concurrente.
+Les avantages incluent : l’absence de publicités, un suivi personnalisé des progrès, l’intégration de la gestion santé (vaccins, médicaments), un Mode Perdu compatible avec tout tag NFC ou QR code, un assistant IA, et une politique de confidentialité robuste (données stockées localement sur iPhone). L’abonnement annuel à 39,99 € coûte moins que quatre mois d’une application concurrente à 9,99 €/mois.
 
 ### Comment PetNudge.fr peut-il m'aider à gérer l'éducation et la santé de mon chien ?
 

@@ -22,7 +22,7 @@ Le marché des applications de santé animale a explosé ces dernières années.
 
 ### Une approche hybride : l'objet et le service
 
-La plupart des applications concurrentes se limitent à un service numérique. PetNudge va plus loin en proposant une **médaille NFC personnalisée** fabriquée en France, imprimée en 3D en plastique ASA étanche. Pour 19,99 € en achat unique, vous obtenez un objet qui permet à toute personne trouvant votre animal de le scanner avec un téléphone récent (iPhone ou Android) et de vous contacter directement — sans avoir besoin d'installer la moindre application.
+La plupart des applications concurrentes se limitent à un service numérique. PetNudge ajoute le **Mode Perdu** : vous imprimez le QR code de votre animal ou programmez n’importe quel tag NFC standard depuis l’app, et toute personne qui trouve votre animal peut le scanner avec un téléphone récent (iPhone ou Android) pour vous contacter directement — sans installer d’application.
 
 Ce point est fondamental. Là où beaucoup d'alternatives à Petnudge.fr exigent que le trouveur installe une application, PetNudge fonctionne avec n'importe quel téléphone récent. Selon les données du site, l'appel direct fonctionne même sans abonnement. C'est un avantage décisif pour un usage réel : plus la friction est faible pour le trouveur, plus vous avez de chances de retrouver votre animal rapidement.
 
@@ -59,7 +59,7 @@ Pour vous aider à y voir clair, voici un tableau comparatif des fonctionnalité
 
 | Fonctionnalité | PetNudge | Applications génériques de notes | Applications vétérinaires basiques |
 |---|---|---|---|
-| Médaille NFC physique | ✅ Oui (19,99 €, fabrication France) | ❌ Non | ❌ Non |
+| Tag NFC ou QR code | ✅ Oui (votre propre tag NFC ou QR imprimé) | ❌ Non | ❌ Non |
 | Sans application pour le trouveur | ✅ Oui | ❌ Non | ❌ Non |
 | Mode Perdu avec récompense | ✅ Oui | ❌ Non | ❌ Non |
 | Assistant santé IA | ✅ Oui | ❌ Non | ❌ Partiel |
@@ -121,7 +121,7 @@ Attention aux offres trop belles pour être vraies. Beaucoup d'applications grat
 
 | Solution | Coût annuel | Fonctionnalités incluses |
 |---|---|---|
-| PetNudge (médaille + app) | 19,99 € + 39,99 € = 59,98 € la première année, puis 39,99 €/an | Tout inclus |
+| PetNudge (app) | 7 jours gratuits, puis 4,99 €/mois ou 39,99 €/an | Tout inclus |
 | Application générique | 0 à 180 €/an | Variable, souvent limité |
 | Carnet papier | 10-20 €/an | Aucun rappel, aucune alerte |
 
@@ -193,7 +193,7 @@ Un abonnement PetNudge à 39,99 €/an est dérisoire comparé à ces coûts pot
 
 ### Qu'est-ce qui rend Petnudge.fr unique par rapport aux autres outils ?
 
-PetNudge combine un objet physique (médaille NFC fabriquée en France, 19,99 €) et une application santé complète. La médaille permet à toute personne trouvant votre animal de vous contacter sans installer d'application, grâce à un simple contact avec un téléphone récent. L'application, en option, ajoute le Mode Perdu, l'assistant santé IA, les rappels vaccins et médicaments, et le suivi du poids avec rapports PDF. Aucun autre outil sur le marché n'offre cette combinaison complète.
+PetNudge combine une application santé complète et un Mode Perdu qui fonctionne avec votre propre tag NFC ou un QR code imprimé. La personne qui trouve votre animal vous contacte sans installer d’application, d’un simple contact avec un téléphone récent. L’application ajoute aussi l’assistant santé IA, les rappels vaccins et médicaments, et le suivi du poids avec rapports PDF.
 
 ### Comment Petnudge.fr aide-t-il à la gestion quotidienne de mon animal ?
 

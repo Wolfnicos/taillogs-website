@@ -42,7 +42,7 @@ En 2026, la quasi-totalité des smartphones du marché intègre un lecteur NFC n
 
 Une médaille NFC se juge d'abord sur sa capacité à résister aux conditions réelles : pluie, chocs, boue, gamelles renversées. Les matériaux de référence sont les plastiques techniques type ASA, connus pour leur résistance aux UV et à l'humidité.
 
-Prenons l'exemple de [PetNudge](https://petnudge.fr) : la médaille est imprimée en 3D en France en plastique ASA étanche. Ce niveau de détail — le choix du matériau, l'ancrage local de la production — constitue un premier indicateur de sérieux. Une médaille qui se décolore ou se fissure après six mois est inutile, quel que soit son prix.
+Un tag d’identification doit durer. Choisissez un modèle étanche, en époxy ou en silicone, qui résiste aux UV et aux chocs. Une médaille qui se décolore ou se fissure après six mois est inutile, quel que soit son prix.
 
 ### La modification des coordonnées : le test décisif
 
@@ -70,7 +70,7 @@ Voici une matrice des fonctionnalités à vérifier avant tout achat, reflétant
 |---------|---------------------------|----------------------|------------------------------------------------|
 | Mise à jour des coordonnées | Regravure payante | En ligne (variable) | En ligne, sans frais, via l'app |
 | Application requise pour le trouveur | Non | Parfois (risque d'abandon) | Non — contact direct via NFC natif |
-| Prix initial | 10–20 € | 15–30 € | 19,99 € (achat unique) |
+| Prix initial | 10–20 € | 15–30 € | Votre propre tag NFC ou QR imprimé |
 | Abonnement obligatoire | Non | Parfois | Non pour la médaille — app en option (7 jours gratuits puis 4,99 €/mois ou 39,99 €/an) |
 | Rappels vaccins et médicaments | Non | Non | Oui (app) |
 | Suivi du poids et rapports vétérinaires | Non | Non | Oui (app) |
@@ -127,7 +127,7 @@ Ce niveau de transparence n'est pas universel. Avant d'adopter une solution, pos
 
 ### Un modèle économique honnête : l'objet et l'app séparés
 
-La force de PetNudge réside dans la clarté de son offre. Le site est explicite : « Un objet. Une app. Deux choses distinctes. » La médaille NFC s'achète une fois (19,99 €, livraison en France incluse) et vous appartient. L'application, elle, est un abonnement optionnel à 4,99 €/mois ou 39,99 €/an, après 7 jours d'essai gratuits.
+La force de PetNudge réside dans la clarté de son offre : PetNudge ne vend pas de tag. Vous imprimez le QR code de votre animal ou programmez n’importe quel tag NFC standard depuis l’app. L’application est un abonnement à 4,99 €/mois ou 39,99 €/an, après 7 jours d’essai gratuits, et le Mode Perdu reste gratuit.
 
 Cette séparation est vertueuse : la fonction première — ramener l'animal à la maison — n'est jamais prise en otage par un abonnement. L'app ajoute une couche de valeur (suivi santé, rappels, Mode Perdu) sans laquelle la médaille reste parfaitement fonctionnelle.
 
@@ -179,7 +179,7 @@ Pour approfondir le sujet des solutions d'identification et de protection des an
 
 ## Prêt à offrir une protection complète à votre animal ?
 
-Ne vous contentez pas d'une médaille qui ne fait qu'identifier. Offrez à votre chien ou votre chat un écosystème complet : identification NFC fiable, rappels vaccins automatiques, suivi du poids et assistant santé IA. Commandez votre médaille PetNudge à 19,99 € (achat unique, livraison en France incluse) et essayez l'application gratuitement pendant 7 jours — sans engagement, sans risque. [Découvrez comment PetNudge peut protéger votre animal dès aujourd'hui →](https://petnudge.fr)
+Ne vous contentez pas d’une médaille qui ne fait qu’identifier. Offrez à votre chien ou votre chat un écosystème complet : identification par tag NFC ou QR code, rappels vaccins automatiques, suivi du poids et assistant santé IA. Essayez l’application gratuitement pendant 7 jours, puis utilisez votre propre tag. [Voir comment utiliser votre propre tag →](https://petnudge.fr/shop.html)
 
 *Last updated: 2026-09-07*
 

@@ -159,7 +159,7 @@ Voici comment appliquer concrètement le concept de standardisation à la gestio
 1. **Créez un profil complet** : téléchargez l'application, ajoutez votre animal avec photo, nom et informations de contact. Cette étape centralise toutes les données futures.
 2. **Enregistrez les informations de santé** : vaccins, traitements en cours, antécédents médicaux. Plus les données sont complètes, plus le suivi est fiable.
 3. **Activez les rappels** : configurez les alertes pour les vaccins et les médicaments. La régularité est la clé de l'efficacité.
-4. **Générez votre médaille NFC** : programmez la médaille avec l'application et attachez-la au collier. En cas de perte, n'importe qui peut vous contacter en un tap — la médaille est fabriquée en France et vendue au prix de 19,99 €.
+- **Programmez votre tag NFC** : programmez n’importe quel tag NFC standard depuis l’application (ou imprimez le QR code) et attachez-le au collier. En cas de perte, n’importe qui peut vous contacter en un geste.
 5. **Activez le mode Perdu si nécessaire** : en un tap, les personnes qui trouvent votre animal voient une alerte urgente avec vos coordonnées et une éventuelle récompense.
 
 ### Le mode Perdu : la standardisation au service de l'urgence

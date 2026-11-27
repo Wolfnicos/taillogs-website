@@ -142,7 +142,7 @@ Vous hésitez entre deux formules d'assurance ? Vous voulez savoir si un symptô
 
 ### La puce NFC PetNudge : une sécurité supplémentaire
 
-Imaginez : votre chien s'échappe pendant une promenade. Sans identification, les frais de fourrière et de recherche peuvent atteindre plusieurs centaines d'euros. Les médailles NFC PetNudge, fabriquées en France à partir de 19,99 €, permettent à toute personne qui trouve votre animal de vous contacter instantanément en tapant simplement son smartphone sur la médaille. Contrairement aux gravures traditionnelles qui deviennent illisibles avec le temps, la médaille NFC se met à jour à distance via l'application. En cas de perte, activez le mode "Perdu" : le trouveur voit immédiatement une alerte urgente avec vos coordonnées et une éventuelle récompense.
+Imaginez : votre chien s’échappe pendant une promenade. Sans identification, les frais de fourrière et de recherche peuvent atteindre plusieurs centaines d’euros. Avec PetNudge, un tag NFC standard ou un QR code imprimé permet à toute personne qui trouve votre animal de vous contacter instantanément avec son smartphone. Contrairement aux gravures traditionnelles qui deviennent illisibles avec le temps, vos coordonnées se mettent à jour depuis l’application. En cas de perte, activez le mode « Perdu » : la personne qui le trouve voit une alerte avec vos coordonnées et une éventuelle récompense.
 
 ### Export des rapports de santé
 

@@ -104,7 +104,7 @@ Un chiot en appartement nécessite un suivi vétérinaire rigoureux : primo-vacc
 
 ### Les médailles NFC : une sécurité supplémentaire
 
-Un chiot curieux en appartement peut facilement filer par la porte quand le livreur sonne. La médaille NFC PetNudge, fabriquée en France et personnalisée au nom de votre chiot, permet à toute personne qui le trouve de scanner la médaille avec son téléphone et de vous appeler immédiatement — sans avoir besoin d'une application. En cas de perte, le mode "Lost Mode" active un message d'alerte avec récompense sur le profil du chiot. Un filet de sécurité indispensable pour les propriétaires en appartement, où les issues sont souvent proches des rues passantes.
+Un chiot curieux en appartement peut facilement filer par la porte quand le livreur sonne. Avec PetNudge, un tag NFC ou un QR code au nom de votre chiot permet à toute personne qui le trouve de le scanner avec son téléphone et de vous appeler immédiatement — sans application. En cas de perte, le Mode Perdu affiche un message d’alerte avec récompense sur le profil du chiot. Un filet de sécurité indispensable pour les propriétaires en appartement, où les issues sont souvent proches des rues passantes.
 
 ---
 

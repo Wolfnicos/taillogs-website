@@ -176,6 +176,6 @@ Pour approfondir vos connaissances sur la santé animale et les outils disponibl
 
 ---
 
-*Cet article est fourni à titre informatif et ne constitue pas un conseil juridique ou financier. Les informations sur les assurances peuvent évoluer ; vérifiez toujours les conditions actuelles auprès des assureurs. Pour le suivi de la santé de votre animal, [découvrez comment PetNudge](https://petnudge.fr/pet.html) peut vous accompagner au quotidien avec son application santé et sa médaille NFC fabriquée en France.*
+*Cet article est fourni à titre informatif et ne constitue pas un conseil juridique ou financier. Les informations sur les assurances peuvent évoluer ; vérifiez toujours les conditions actuelles auprès des assureurs. Pour le suivi de la santé de votre animal, [découvrez comment PetNudge](https://petnudge.fr/) peut vous accompagner au quotidien avec son application santé et son Mode Perdu, compatible avec tout tag NFC ou QR code.*
 
 **Last updated : 2026-08-26**

@@ -146,7 +146,7 @@ En plus des rappels de médicaments et de vaccins, l'application vous permet de 
 
 ### La médaille NFC : comment ça marche ?
 
-PetNudge propose des médailles NFC personnalisées, fabriquées en France et vendues au prix de **19,99 €**. Contrairement aux médailles gravées classiques, la médaille NFC peut être programmée directement depuis l'application. Le fonctionnement est simple :
+Avec PetNudge, vous utilisez votre propre tag NFC (ou un QR code imprimé). Contrairement aux médailles gravées classiques, le tag NFC se programme directement depuis l’application. Le fonctionnement est simple :
 
 1. **Créez la médaille** dans l'application en associant le profil de votre animal.
 2. **Attachez la médaille au collier** de votre animal.
@@ -171,7 +171,7 @@ Cette solution connectée est un complément moderne à la puce électronique ob
 | **Lecture** | Nécessite un scanner vétérinaire | Lecture directe | Smartphone moderne |
 | **Mise à jour des informations** | Impossible sans vétérinaire | Impossible (gravure) | Instantanée via l'app |
 | **Affichage d'une alerte de perte** | Non | Non | Oui (Lost Mode) |
-| **Prix** | Variable (chez le vétérinaire) | 5–15 € | 19,99 € |
+| **Prix** | Variable (chez le vétérinaire) | 5–15 € | Quelques euros (tag NFC standard) |
 | **Fabrication** | Standard | Variable | France |
 
 Comme le souligne la page d'accueil de PetNudge, les puces électroniques nécessitent une visite chez le vétérinaire pour être lues, et les médailles gravées deviennent obsolètes quand votre numéro de téléphone change. La médaille NFC résout ces deux problèmes : elle est lisible par tout le monde et mise à jour à distance.
@@ -186,7 +186,7 @@ Ce tutoriel d'utilisation pour débutants vous a montré les bases : créer un p
 - ✅ **Jour 2** : Saisissez l'historique des vaccins et les traitements en cours.
 - ✅ **Jour 3** : Programmez les rappels de médicaments et les prochains rendez-vous.
 - ✅ **Jour 4** : Explorez l'assistant IA avec 2–3 questions sur la santé de votre animal.
-- ✅ **Jour 5** : Commandez votre médaille NFC et configurez le Lost Mode.
+- **Jour 5** : Programmez votre tag NFC (ou imprimez le QR code) et configurez le Mode Perdu.
 
 ### Un point sur la confidentialité
 
@@ -196,7 +196,7 @@ PetNudge se distingue par une approche "privacy-first" : vos données de santé 
 
 Vous savez maintenant utiliser les fonctionnalités de base. Pour aller plus loin, découvrez notre guide complet sur [comment identifier son animal en France](https://petnudge.fr/blog/comment-identifier-son-animal-france.html) et les obligations légales en vigueur. Et si vous hésitez encore sur le type de médaille à choisir, notre [guide d'achat des médailles NFC pour chiens](https://petnudge.fr/blog/medailles-nfc-pour-chiens.html) vous aidera à comparer les options.
 
-**Passez à l'action dès maintenant :** Téléchargez l'application, créez le profil de votre animal et commandez votre médaille NFC à 19,99 € pour ne plus jamais craindre une perte. Votre animal mérite cette tranquillité d'esprit — et vous aussi.
+**Passez à l’action dès maintenant :** Téléchargez l’application, créez le profil de votre animal et programmez votre propre tag NFC ou QR code pour ne plus jamais craindre une perte. Votre animal mérite cette tranquillité d’esprit — et vous aussi.
 
 ---
 

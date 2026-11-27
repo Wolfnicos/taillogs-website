@@ -34,7 +34,7 @@ Une solution d'identification moderne se compose généralement de deux élémen
 
 | Composant | Fonction principale | Modèle économique |
 |-----------|---------------------|-------------------|
-| **La médaille physique** | Contient la puce NFC, personnalisée au nom de l'animal | Achat unique (ex. 19,99 € chez PetNudge) |
+| **Le tag physique** | Contient la puce NFC (ou un QR code imprimé) | Quelques euros pour un tag NFC standard, presque rien pour un QR imprimé |
 | **La plateforme de données** | Gère le profil public, les coordonnées, le mode perdu | Abonnement optionnel ou gratuit selon les marques |
 | **L'application compagnon** | Suivi santé, rappels vaccins, historique | Abonnement séparé (ex. 4,99 €/mois chez PetNudge) |
 
@@ -125,8 +125,7 @@ L'adoption d'une médaille NFC ne se limite pas à l'achat. Pour maximiser son e
 
 ### Guide pas à pas : configurer votre médaille NFC en 10 minutes
 
-**Étape 1 : Commandez votre médaille personnalisée**
-Choisissez un modèle avec le nom de votre animal. Chez PetNudge, la médaille coûte 19,99 €, livraison en France incluse, expédiée sous 24 à 48 heures. Elle est imprimée en 3D en France dans un plastique ASA étanche et résistant.
+**Étape 1 : Procurez-vous un tag** Choisissez un tag NFC étanche marqué NTAG213, NTAG215 ou NTAG216, ou imprimez le QR code de votre animal. PetNudge ne vend pas de tag : [notre guide](https://petnudge.fr/shop.html) explique comment le choisir et le programmer.
 
 **Étape 2 : Créez votre profil public**
 Dès réception, enregistrez votre médaille et complétez le profil : nom de l'animal, photo, votre numéro de téléphone. Ce profil est ce que verra le trouveur.
@@ -212,10 +211,10 @@ Pour approfondir votre réflexion sur la protection de votre animal, consultez c
 
 ---
 
-**Notre avis final sur les médailles d'identification intelligentes en 2026 :** oui, elles sont utiles, à condition de comprendre ce qu'elles sont — un complément à l'identification officielle, pas un remplacement. À 19,99 € pour une médaille PetNudge, l'investissement est faible face au bénéfice potentiel : retrouver votre animal plus rapidement, avec des coordonnées toujours à jour, et sans dépendre de la bonne volonté d'un trouveur qui doit noter un numéro sur un bout de papier.
+**Notre avis final sur les médailles d’identification intelligentes en 2026 :** oui, elles sont utiles, à condition de comprendre ce qu’elles sont — un complément à l’identification officielle, pas un remplacement. Un tag NFC standard coûte peu et un QR code imprimé presque rien : l’investissement est faible face au bénéfice potentiel, retrouver votre animal plus rapidement, avec des coordonnées toujours à jour.
 
 La technologie NFC pour animaux a atteint sa maturité en 2026 : les puces sont fiables, les smartphones universellement compatibles, et les plateformes comme PetNudge ont simplifié l'expérience au point que le trouveur n'a aucune manipulation à faire. Si votre animal sort, s'échappe parfois, ou si vous voulez simplement maximiser ses chances de retour, la médaille NFC est un choix rationnel.
 
-**Passez à l'action :** Commandez votre médaille NFC personnalisée à 19,99 € sur [PetNudge.fr](https://petnudge.fr) — livrée sous 24-48h, fabriquée en France, et testez l'application gratuitement pendant 7 jours pour configurer votre profil et le Mode Perdu. Votre animal mérite cette sécurité supplémentaire, et vous méritez la tranquillité d'esprit.
+**Passez à l’action :** Utilisez votre propre tag NFC ou imprimez un QR code ([voir le guide](https://petnudge.fr/shop.html)), et testez l’application gratuitement pendant 7 jours pour configurer votre profil et le Mode Perdu. Votre animal mérite cette sécurité supplémentaire, et vous méritez la tranquillité d’esprit.
 
 *Dernière mise à jour : 2026-09-09*

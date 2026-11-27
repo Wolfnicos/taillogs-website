@@ -163,3 +163,13 @@
 /* Intrinsic image widths must never widen the store's mobile grid. */
 .shop-page .product-gallery,.shop-page .product-details{min-width:0;max-width:100%}
 @media(max-width:760px){.shop-page .product-showcase{grid-template-columns:minmax(0,1fr)}.shop-page .trust-badges-hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 20px}.shop-page .trust-badge{justify-content:flex-start}}
+
+/* "Keep exploring": internal links between feature pages, guides and the tag page, plus sources. */
+.related-links__title { text-align: center; margin-bottom: 1.5rem; }
+.related-links__list { list-style: none; margin: 0; padding: 0; }
+.related-links__list li { border-top: 1px solid var(--pn-line, #e4e2da); padding: 1rem 0; display: grid; gap: 0.25rem; }
+.related-links__list a { font-weight: 600; color: var(--pn-ink, #20251f); text-decoration: underline; text-underline-offset: 3px; }
+.related-links__list a:hover { color: var(--pn-accent, #55654a); }
+.related-links__list span { font-size: 14px; color: var(--pn-ink-2, #5b6154); }
+.related-links__sources { margin-top: 1.5rem; font-size: 13px; line-height: 1.7; color: var(--pn-ink-2, #5b6154); }
+.related-links__sources a { color: inherit; text-decoration: underline; }

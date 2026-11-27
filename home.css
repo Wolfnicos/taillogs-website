@@ -1238,3 +1238,6 @@ a.pn-health__card:hover {
     gap: 3.5rem;
   }
 }
+
+.pn-all__group h4 a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pn-all__group h4 a:hover { color: var(--pn-accent); }

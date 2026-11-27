@@ -36,7 +36,16 @@ const tagPageCopy = { en: {
   "tag.faq.2.q": "Which phones can read the tag?",
   "tag.faq.2.a": "Any smartphone camera reads the QR code. Most recent iPhones and Android phones read NFC tags with a tap.",
   "tag.faq.3.q": "I bought a PetNudge medal before. Does it still work?",
-  "tag.faq.3.a": "Yes. Medals sold earlier keep opening your pet’s profile, and Lost Mode works on them as before."
+  "tag.faq.3.a": "Yes. Medals sold earlier keep opening your pet’s profile, and Lost Mode works on them as before.",
+  "tag.rel.title": "Keep exploring",
+  "tag.rel1.t": "Lost pet: the first steps to take",
+  "tag.rel1.d": "What to do in the first hours.",
+  "tag.rel2.t": "Found a lost pet? What to do",
+  "tag.rel2.d": "How to get a stray pet back home.",
+  "tag.rel3.t": "Everything PetNudge does",
+  "tag.rel3.d": "Health record, reminders, AI help and more.",
+  "tag.rel4.t": "Pet vaccine tracker and reminders",
+  "tag.rel4.d": "Every vaccine with its due date."
 }, fr: {
   "tag.crumb": "Votre propre tag",
   "tag.badge": "Aucun tag à nous acheter",
@@ -70,7 +79,16 @@ const tagPageCopy = { en: {
   "tag.faq.2.q": "Quels téléphones peuvent lire le tag ?",
   "tag.faq.2.a": "L'appareil photo de n'importe quel smartphone lit le QR code. La plupart des iPhone et Android récents lisent les tags NFC d'un simple contact.",
   "tag.faq.3.q": "J'ai acheté une médaille PetNudge avant. Fonctionne-t-elle toujours ?",
-  "tag.faq.3.a": "Oui. Les médailles vendues auparavant ouvrent toujours le profil de votre animal, et le Mode Perdu fonctionne comme avant."
+  "tag.faq.3.a": "Oui. Les médailles vendues auparavant ouvrent toujours le profil de votre animal, et le Mode Perdu fonctionne comme avant.",
+  "tag.rel.title": "Pour aller plus loin",
+  "tag.rel1.t": "Animal perdu : les premiers réflexes",
+  "tag.rel1.d": "Que faire dans les premières heures.",
+  "tag.rel2.t": "Vous avez trouvé un animal perdu ?",
+  "tag.rel2.d": "Comment aider un animal à rentrer chez lui.",
+  "tag.rel3.t": "Tout ce que fait PetNudge",
+  "tag.rel3.d": "Carnet de santé, rappels, aide IA et plus.",
+  "tag.rel4.t": "Suivi et rappels de vaccins",
+  "tag.rel4.d": "Chaque vaccin avec sa date."
 } };
 
 document.addEventListener('DOMContentLoaded', () => {

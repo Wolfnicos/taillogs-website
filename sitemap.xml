@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://petnudge.fr/ai-pet-assistant.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://petnudge.fr/images/badges/app-store-en.svg</image:loc>
     </image:image>
@@ -1344,7 +1344,7 @@
   </url>
   <url>
     <loc>https://petnudge.fr/medication-reminder.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://petnudge.fr/images/badges/app-store-en.svg</image:loc>
     </image:image>
@@ -1354,49 +1354,28 @@
   </url>
   <url>
     <loc>https://petnudge.fr/privacy.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://petnudge.fr/images/badges/app-store-en.svg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://petnudge.fr/shop.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
-      <image:loc>https://petnudge.fr/images/badges/app-store-fr.svg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://petnudge.fr/images/hero-heart-wood.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://petnudge.fr/images/hero-star-wood.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://petnudge.fr/images/hero-blue-wood.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://petnudge.fr/images/hero-lifestyle.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://petnudge.fr/images/hero-back-lifestyle.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://petnudge.fr/images/medal-black-bone.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://petnudge.fr/images/medal-blue-back.webp</image:loc>
+      <image:loc>https://petnudge.fr/images/badges/app-store-en.svg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://petnudge.fr/terms.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://petnudge.fr/images/badges/app-store-en.svg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://petnudge.fr/vaccination-tracker.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <image:image>
       <image:loc>https://petnudge.fr/images/badges/app-store-en.svg</image:loc>
     </image:image>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Use Your Own NFC Tag or QR Code | PetNudge</title>
+<title>NFC &amp; QR Code Pet ID Tag: Use Your Own | PetNudge</title>
 <meta name="description" content="PetNudge doesn&#x27;t sell tags. Print your pet&#x27;s QR code at home or program any NTAG213, NTAG215 or NTAG216 NFC tag from the app. Lost Mode stays free.">
 <link rel="canonical" href="https://petnudge.fr/shop.html">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#f6f4ef">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="Use Your Own NFC Tag or QR Code | PetNudge">
+<meta property="og:title" content="NFC &amp; QR Code Pet ID Tag: Use Your Own | PetNudge">
 <meta property="og:description" content="PetNudge doesn&#x27;t sell tags. Print your pet&#x27;s QR code at home or program any NTAG213, NTAG215 or NTAG216 NFC tag from the app. Lost Mode stays free.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://petnudge.fr/shop.html">
@@ -21,7 +21,7 @@
 <meta property="og:locale" content="en_CA">
 <meta property="og:locale:alternate" content="fr_CA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Use Your Own NFC Tag or QR Code | PetNudge">
+<meta name="twitter:title" content="NFC &amp; QR Code Pet ID Tag: Use Your Own | PetNudge">
 <meta name="twitter:description" content="PetNudge doesn&#x27;t sell tags. Print your pet&#x27;s QR code at home or program any NTAG213, NTAG215 or NTAG216 NFC tag from the app. Lost Mode stays free.">
 <meta name="twitter:image" content="https://petnudge.fr/images/social-preview.jpg">
 <script type="application/ld+json">
@@ -32,7 +32,7 @@
       "@type": "WebPage",
       "@id": "https://petnudge.fr/shop.html#webpage",
       "url": "https://petnudge.fr/shop.html",
-      "name": "Use Your Own NFC Tag or QR Code | PetNudge",
+      "name": "NFC &amp; QR Code Pet ID Tag: Use Your Own | PetNudge",
       "description": "PetNudge doesn't sell tags. Print your pet's QR code at home or program any NTAG213, NTAG215 or NTAG216 NFC tag from the app. Lost Mode stays free.",
       "inLanguage": "en",
       "isPartOf": { "@id": "https://petnudge.fr/#website" },
@@ -56,7 +56,7 @@
   plausible.init()
 </script>
 <link rel="stylesheet" href="/premium.css?v=1">
-<link rel="stylesheet" href="/secondary.css?v=1">
+<link rel="stylesheet" href="/secondary.css?v=2">
 <link rel="stylesheet" href="/store-badges.css?v=1">
 <style>.tag-note{max-width:640px;margin:2rem auto 0;text-align:center;font-size:14px;line-height:1.7;color:var(--pn-ink-2)}</style>
 <script src="/premium.js?v=2" defer></script>
@@ -249,6 +249,17 @@
 </div>
 </div>
 </section>
+<section class="section related-links" aria-labelledby="related-title">
+<div class="container container--narrow">
+<h2 class="section__title related-links__title" id="related-title" data-i18n="tag.rel.title">Keep exploring</h2>
+<ul class="related-links__list">
+<li><a data-i18n="tag.rel1.t" href="/blog/lost-pet-first-steps/" data-href-fr="/blog/animal-perdu-premiers-reflexes/">Lost pet: the first steps to take</a><span data-i18n="tag.rel1.d">What to do in the first hours.</span></li>
+<li><a data-i18n="tag.rel2.t" href="/blog/found-lost-pet-what-to-do/" data-href-fr="/blog/animal-perdu-trouve-que-faire/">Found a lost pet? What to do</a><span data-i18n="tag.rel2.d">How to get a stray pet back home.</span></li>
+<li><a data-i18n="tag.rel3.t" href="/#all-features">Everything PetNudge does</a><span data-i18n="tag.rel3.d">Health record, reminders, AI help and more.</span></li>
+<li><a data-i18n="tag.rel4.t" href="/vaccination-tracker.html">Pet vaccine tracker and reminders</a><span data-i18n="tag.rel4.d">Every vaccine with its due date.</span></li>
+</ul>
+</div>
+</section>
 </main>
 
 <footer class="footer">
@@ -320,9 +331,22 @@
       document.querySelectorAll('.pn-year').forEach(function(el){ el.textContent = String(new Date().getFullYear()); });
     })();
   </script>
+<script>
+  (function(){
+    function syncBlogLinks(){
+      var l = (document.documentElement.lang || 'en').slice(0, 2);
+      document.querySelectorAll('[data-href-fr]').forEach(function(a){
+        if (!a.dataset.hrefEn) a.dataset.hrefEn = a.getAttribute('href');
+        a.setAttribute('href', l === 'fr' ? a.dataset.hrefFr : a.dataset.hrefEn);
+      });
+    }
+    new MutationObserver(syncBlogLinks).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    syncBlogLinks();
+  })();
+</script>
 <script defer src="script.js?v=20261127-2"></script>
 <script defer src="home-translations.js?v=20261127-7"></script>
-<script defer src="tag-translations.js?v=20261127-1"></script>
+<script defer src="tag-translations.js?v=20261127-2"></script>
 <script defer src="/premium-translations.js?v=20261023-1"></script>
 <script defer src="/store-badges.js?v=2"></script>
 </body>
